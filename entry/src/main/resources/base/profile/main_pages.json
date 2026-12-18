@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/Home",
+    "pages/Measure",
+    "pages/Result",
+    "pages/PracticePick",
+    "pages/Practice",
+    "pages/History",
+    "pages/Settings"
+  ]
+}

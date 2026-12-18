@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "层理 · 把「理」切开看层"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "「理」是有层数的"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "层理"
+    },
+    {
+      "name": "net_reason",
+      "value": "调用华为云模型判定回答"
+    },
+    {
+      "name": "mic_reason",
+      "value": "语音答题时把你的回答转成文字"
+    }
+  ]
+}

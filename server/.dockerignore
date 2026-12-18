@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.env
+.git/
+data/
+tests/
+smoke_test.py
+Dockerfile
+docker-compose.yml
+README*

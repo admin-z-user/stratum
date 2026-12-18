@@ -1,0 +1,7 @@
+{
+  "layered-image":
+  {
+    "background" : "$media:forest_icon",
+    "foreground" : "$media:rings"
+  }
+}

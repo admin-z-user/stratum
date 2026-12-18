@@ -1,0 +1,21 @@
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+.preview/
+*.log
+/C
+__pycache__/
+.pytest_cache/
+.venv/
+# 后端本地数据与凭证
+server/data/
+server/.env

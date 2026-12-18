@@ -1,0 +1,9 @@
+# Python 3.12-compatible API and lightweight runtime dependencies.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+SQLAlchemy==2.0.36
+PyMySQL==1.1.1
+# Optional at runtime: auth/storage work without it if this package is omitted.
+python-dotenv==1.0.1
+# Huawei OBS SDK (imported lazily only when OBS_* is configured).
+esdk-obs-python==3.23.5
